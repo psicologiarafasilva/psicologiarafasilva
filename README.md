@@ -19,8 +19,8 @@ Os textos estão no HTML. Não há etapa de build: salvou, entrou na `main`, o s
 | `relacionamentos/index.html` | Página do anúncio de relacionamentos |
 | `trabalho/index.html` | Página do anúncio de trabalho |
 | `privacidade/index.html` | Política de privacidade (LGPD) |
-| `css/styles.css` | Cores, fontes e espaçamento. As cores principais estão no bloco `:root` no topo |
-| `js/main.js` | Menu do celular e, no final do arquivo, o lugar dos IDs do Google Analytics 4 e do Google Ads |
+| `css/styles.css` | Cores, fontes e espaçamento. As cores principais estão no bloco `:root` no topo. O link nas páginas leva `?v=20251215`: ao mudar o CSS, troque esse valor em todas as páginas, senão quem já visitou o site pode continuar vendo a versão antiga |
+| `js/main.js` | Menu do celular e, no final do arquivo, o lugar dos IDs do Google Analytics 4 e do Google Ads. O mesmo `?v=` vale para este arquivo |
 | `img/` | Foto e imagem de compartilhamento |
 | `sitemap.xml` e `robots.txt` | Endereços absolutos para o Google |
 
@@ -52,15 +52,14 @@ Cada botão abre o WhatsApp com uma frase pronta. A frase está codificada no `h
 
 Para trocar uma frase, monte de novo o link em [wa.me](https://wa.me/) com o texto novo e substitua o `href`. Para trocar o número, busque `5514988140602`, `(14) 98814-0602` e `+55-14-98814-0602` (este último está no JSON-LD).
 
-## Foto
+## Fotos
 
-A foto usada no site está em:
+Há três retratos, cada um em WebP e JPG, nos tamanhos 800 e 480 px de largura. O navegador escolhe pelo `srcset`. A mesma foto não se repete na mesma página.
 
-- `img/rafaela-800.webp` e `img/rafaela-800.jpg` (800×1273)
-- `img/rafaela-480.webp` e `img/rafaela-480.jpg` (480×764)
-- `img/og.jpg` (1200×630, imagem de compartilhamento)
-
-Se entrar uma foto nova, gere os mesmos tamanhos, mantenha os nomes e a proporção (o HTML declara `width="800"` e `height="1273"`). Tamanho pequeno ajuda o celular. WebP é o que o navegador moderno baixa; o JPG fica de reserva.
+- `img/rafaela-laranja-800` e `rafaela-laranja-480` (800×1200): blazer cinza, fundo laranja. Hero da home, de trabalho e de relacionamentos, e a imagem de compartilhamento.
+- `img/rafaela-livro-800` e `rafaela-livro-480` (800×1200): com o livro. Hero de ansiedade.
+- `img/rafaela-800` e `rafaela-480` (800×1273): blazer verde, fundo escuro. Seção Sobre.
+- `img/og.jpg` (1200×630): cartão de compartilhamento, a partir da foto de fundo laranja.
 
 ## O que ainda precisa ser preenchido
 

@@ -744,6 +744,18 @@ address { font-style: normal; margin: 0 0 0.8rem; }
 .final-cta a,
 .final-cta a:visited { color: #fff; }
 
+.final-cta a.btn-secondary,
+.final-cta a.btn-secondary:visited {
+  color: var(--navy);
+  background: #fff;
+  border-color: var(--orange);
+}
+
+.final-cta a.btn-secondary:hover {
+  background: var(--orange-soft);
+  color: var(--navy);
+}
+
 /* Footer */
 .site-footer {
   background: var(--navy-deep);

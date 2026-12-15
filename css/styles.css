@@ -805,11 +805,6 @@ address { font-style: normal; margin: 0 0 0.8rem; }
 
 @media (min-width: 800px) {
   .checks { grid-template-columns: 1fr 1fr; }
-  .checks-quotes li:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-    justify-self: center;
-    width: calc(50% - 0.325rem);
-  }
   .niche-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
   .steps { grid-template-columns: 1fr 1fr; }
   .split { grid-template-columns: 1fr 1fr; }

@@ -1,5 +1,5 @@
 /* Rafaela Silva — site estático
-   Cores da referência que ela gosta, com botões escurecidos para o contraste.
+   Paleta própria: azul-marinho e laranja (não o coral da referência).
    Poppins (OFL): ver fonts/OFL.txt */
 
 @font-face {
@@ -30,24 +30,24 @@
 }
 
 :root {
-  --navy: #003857;
-  --navy-deep: #0c2a40;
-  --ink: #143757;
-  --coral: #e37d7c;
-  --coral-soft: #f8e8e7;
-  --btn: #b85051;
-  --btn-hover: #943f41;
-  --link: #8e3e41;
-  --bg: #f7f7f7;
-  --text: #24343e;
-  --muted: #4d5d68;
-  --line: #e3eaee;
+  --navy: #1b2a4a;
+  --navy-deep: #121c33;
+  --ink: #1b2a4a;
+  --orange: #e8772e;
+  --orange-soft: #fff1e4;
+  --btn: #b8470e;
+  --btn-hover: #8c3409;
+  --link: #9a3a0b;
+  --bg: #eef2f7;
+  --text: #2c3548;
+  --muted: #4a5874;
+  --line: #d5dce8;
   --wa: #0e7a52;
   --wa-hover: #0b6343;
   --white: #fff;
   --header: 4.25rem;
   --radius: 1.25rem;
-  --shadow: 0 12px 32px rgba(0, 56, 87, 0.08);
+  --shadow: 0 12px 32px rgba(27, 42, 74, 0.08);
   --max: 70rem;
   --font: "Poppins", "Segoe UI", sans-serif;
   color-scheme: light;
@@ -194,7 +194,7 @@ li a,
   height: 2.5rem;
   border-radius: 0.75rem;
   background: var(--navy);
-  color: #f6c9c8;
+  color: #ffd7b0;
   display: grid;
   place-items: center;
   font-weight: 600;
@@ -266,7 +266,7 @@ li a,
 .nav a:hover { text-decoration: underline; text-underline-offset: 0.18em; }
 
 .nav a[aria-current="page"] {
-  background: var(--coral-soft);
+  background: var(--orange-soft);
   color: var(--link);
   text-decoration: none;
 }
@@ -381,7 +381,7 @@ a.btn-secondary:visited {
   background-size: 28px 28px;
   color: #f4f8fb;
   padding: 1.6rem 0 2.4rem;
-  border-bottom: 6px solid var(--coral);
+  border-bottom: 6px solid var(--orange);
 }
 
 .hero :focus-visible,
@@ -395,8 +395,8 @@ a.btn-secondary:visited {
   align-items: center;
 }
 
-.hero .kicker { color: #f6c9c8; }
-.hero h1 { color: var(--coral); max-width: 18em; }
+.hero .kicker { color: #ffd7b0; }
+.hero h1 { color: var(--orange); max-width: 18em; }
 .hero .lede {
   color: #f4f8fb;
   font-size: 1.08rem;
@@ -441,7 +441,7 @@ a.btn-secondary:visited {
   width: 0.45rem;
   height: 0.45rem;
   border-radius: 50%;
-  background: var(--coral);
+  background: var(--orange);
   flex: none;
 }
 
@@ -459,7 +459,7 @@ a.btn-secondary:visited {
   right: 0;
   bottom: 0;
   left: 0.7rem;
-  background: var(--coral);
+  background: var(--orange);
   border-radius: 1.5rem 1.5rem 4.25rem 1.5rem;
 }
 
@@ -537,7 +537,7 @@ a.btn-secondary:visited {
   height: 1.35rem;
   margin-top: 0.12rem;
   border-radius: 50%;
-  background: var(--coral-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23003857' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M3.5 8.5 6.5 11.5 12.5 5'/%3E%3C/svg%3E") center / 0.85rem no-repeat;
+  background: var(--orange-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%231B2A4A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M3.5 8.5 6.5 11.5 12.5 5'/%3E%3C/svg%3E") center / 0.85rem no-repeat;
 }
 
 /* Niches */
@@ -549,7 +549,7 @@ a.btn-secondary:visited {
   border-radius: 1.4rem;
   padding: 1.3rem 1.15rem 1.2rem;
   box-shadow: var(--shadow);
-  border-top: 6px solid var(--coral);
+  border-top: 6px solid var(--orange);
 }
 
 .niche.trabalho { border-top-color: var(--navy); }
@@ -609,7 +609,7 @@ a.btn-secondary:visited {
 address { font-style: normal; margin: 0 0 0.8rem; }
 
 .plain {
-  background: var(--coral-soft);
+  background: var(--orange-soft);
   border-radius: var(--radius);
   padding: 1.2rem 1.15rem 0.4rem;
 }
@@ -628,7 +628,7 @@ address { font-style: normal; margin: 0 0 0.8rem; }
   width: 3rem;
   height: 4px;
   border-radius: 4px;
-  background: var(--coral);
+  background: var(--orange);
   margin-bottom: 0.8rem;
 }
 
@@ -720,7 +720,7 @@ address { font-style: normal; margin: 0 0 0.8rem; }
 
 .final-cta h2 { color: #fff; }
 .final-cta p { color: #e4eef4; }
-.final-cta .legal { color: #f6c9c8; font-weight: 600; }
+.final-cta .legal { color: #ffd7b0; font-weight: 600; }
 .final-cta .actions { justify-content: center; }
 
 .final-cta a,
@@ -788,7 +788,7 @@ address { font-style: normal; margin: 0 0 0.8rem; }
   background: var(--navy);
   color: #f4f8fb;
   padding: 2.2rem 0 2rem;
-  border-bottom: 6px solid var(--coral);
+  border-bottom: 6px solid var(--orange);
 }
 
 .page-hero h1 { color: #fff; max-width: 20em; }

@@ -56,9 +56,9 @@ Para trocar uma frase, monte de novo o link em [wa.me](https://wa.me/) com o tex
 
 Há três retratos, cada um em WebP e JPG, nos tamanhos 800 e 480 px de largura. O navegador escolhe pelo `srcset`. A mesma foto não se repete na mesma página.
 
-- `img/rafaela-laranja-800` e `rafaela-laranja-480` (800×1200): blazer cinza, fundo laranja. Hero da home, de trabalho e de relacionamentos, e a imagem de compartilhamento.
+- `img/rafaela-800` e `rafaela-480` (800×1273): blazer verde, fundo escuro. Hero da home e a seção Sobre das outras páginas.
+- `img/rafaela-laranja-800` e `rafaela-laranja-480` (800×1200): blazer cinza, fundo laranja. Sobre da home, hero de trabalho e de relacionamentos, e a imagem de compartilhamento.
 - `img/rafaela-livro-800` e `rafaela-livro-480` (800×1200): com o livro. Hero de ansiedade.
-- `img/rafaela-800` e `rafaela-480` (800×1273): blazer verde, fundo escuro. Seção Sobre.
 - `img/og.jpg` (1200×630): cartão de compartilhamento, a partir da foto de fundo laranja.
 
 ## O que ainda precisa ser preenchido

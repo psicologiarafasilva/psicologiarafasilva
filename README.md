@@ -19,7 +19,7 @@ Os textos estão no HTML. Não há etapa de build: salvou, entrou na `main`, o s
 | `relacionamentos/index.html` | Página do anúncio de relacionamentos |
 | `trabalho/index.html` | Página do anúncio de trabalho |
 | `privacidade/index.html` | Política de privacidade (LGPD) |
-| `css/styles.css` | Cores, fontes e espaçamento. As cores principais estão no bloco `:root` no topo. O link nas páginas leva `?v=20251215`: ao mudar o CSS, troque esse valor em todas as páginas, senão quem já visitou o site pode continuar vendo a versão antiga |
+| `css/styles.css` | Cores, fontes e espaçamento. As cores principais estão no bloco `:root` no topo. O link nas páginas leva `?v=20251216`: ao mudar o CSS, troque esse valor em todas as páginas, senão quem já visitou o site pode continuar vendo a versão antiga |
 | `js/main.js` | Menu do celular e, no final do arquivo, o lugar dos IDs do Google Analytics 4 e do Google Ads. O mesmo `?v=` vale para este arquivo |
 | `img/` | Foto e imagem de compartilhamento |
 | `sitemap.xml` e `robots.txt` | Endereços absolutos para o Google |

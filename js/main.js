@@ -41,6 +41,33 @@
     sections.forEach(function (el) { observer.observe(el); });
   }
 
+  var igBlock = document.querySelector(".ig-block");
+  if (igBlock) {
+    function loadInstagramEmbeds() {
+      if (document.querySelector("script[data-ig-embed]")) return;
+      var script = document.createElement("script");
+      script.async = true;
+      script.src = "//www.instagram.com/embed.js";
+      script.setAttribute("data-ig-embed", "");
+      script.onload = function () {
+        if (window.instgrm && window.instgrm.Embeds) window.instgrm.Embeds.process();
+      };
+      document.body.appendChild(script);
+    }
+    if ("IntersectionObserver" in window) {
+      var igObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          igObserver.disconnect();
+          loadInstagramEmbeds();
+        });
+      }, { rootMargin: "240px 0px" });
+      igObserver.observe(igBlock);
+    } else {
+      loadInstagramEmbeds();
+    }
+  }
+
   var floatBtn = document.querySelector(".wa-float");
   if (floatBtn) {
     var hero = document.querySelector(".hero, .page-hero");

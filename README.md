@@ -64,17 +64,16 @@ Se entrar uma foto nova, gere os mesmos tamanhos, mantenha os nomes e a proporç
 
 ## O que ainda precisa ser preenchido
 
-Busque no projeto por `TODO Rafaela`. Hoje falta, porque não estava confirmado e não deve ser inventado:
+O que já está no site, confirmado por ela: psicóloga formada em 2018 (sem o nome da faculdade), pós-graduada em Gestão Estratégica de T&D (Treinamento e Desenvolvimento), atendimento em psicanálise, e-mail psicologiarafasilva@gmail.com, adultos em sessão individual, horários de segunda a sexta, 8h–14h e 18h–20h.
 
-1. **Formação** — graduação, instituição, ano e formações em psicanálise. Só o que você de fato tem. O comentário está na seção Sobre.
-2. **E-mail profissional** — se quiser mostrar no rodapé e na privacidade.
-3. **Duração da sessão em minutos** — se quiser publicar o número. A página diz que a frequência mais comum é semanal e que a duração é combinada no início.
-4. **Horários** — o site usa o que está no Perfil da Empresa no Google: segunda a sexta, 8h–14h e 18h–20h. Sábado e domingo, fechado.
-5. **Público** — o site diz atendimento individual de adultos, sem crianças e sem terapia de casal com as duas pessoas na sessão. Confirme se é isso.
-6. **Texto de apresentação** — o da seção Sobre pode ser trocado por palavras suas.
-7. **Logo** — se tiver, no lugar do monograma “R” do cabeçalho.
-8. **IDs do GA4 e do Google Ads** — comentados no final de `js/main.js`. Enquanto estiverem comentados, o site não coloca cookie de medição. Ao ativar, atualize a página de privacidade.
-9. **Fotos do consultório em alta**, se quiser acrescentar depois.
+Busque no projeto por `TODO Rafaela`. Ainda falta, e não deve ser inventado:
+
+1. **Instituição da graduação** em Psicologia (2018). O comentário está na seção Sobre.
+2. **Duração da sessão em minutos** — se quiser publicar o número. A página diz que a frequência mais comum é semanal e que a duração é combinada no início.
+3. **Texto de apresentação** — o da seção Sobre pode ser trocado por palavras suas.
+4. **Logo** — se tiver, no lugar do monograma “R” do cabeçalho.
+5. **IDs do GA4 e do Google Ads** — ainda não existem. Continuam comentados no final de `js/main.js`. Enquanto estiverem comentados, o site não coloca cookie de medição. Ao ativar, atualize a página de privacidade.
+6. **Fotos do consultório em alta**, se quiser acrescentar depois.
 
 ## Medir os cliques no WhatsApp
 

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://psicologiarafasilva.github.io/psicologiarafasilva/sitemap.xml

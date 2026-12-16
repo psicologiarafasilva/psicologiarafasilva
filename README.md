@@ -106,7 +106,7 @@ Faça isso só quando for a hora. Não adicione `CNAME` neste repositório antes
 
 ## Ética na divulgação
 
-O site evita o que o Código de Ética do Psicólogo não permite na publicidade: depoimento de paciente, promessa de resultado, preço como propaganda e sensacionalismo. O nome completo, a palavra “Psicóloga” e o CRP 06/224351 aparecem no cabeçalho, perto dos botões e no rodapé.
+O site evita o que o Código de Ética do Psicólogo não permite na publicidade: depoimento de paciente, promessa de resultado, preço como propaganda e sensacionalismo. O nome completo, a palavra “Psicóloga” e o CRP 06/224351 aparecem no rodapé e nas linhas legais junto dos botões. O cabeçalho usa o logo, com o texto alternativo “Rafaela Silva Psicóloga”.
 
 Não publique avaliação do Google, antes e depois, nem frase do tipo “resultado garantido” ou “última vaga”. Valor da sessão fica para o WhatsApp.
 

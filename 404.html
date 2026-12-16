@@ -6,6 +6,9 @@
   <title>Página não encontrada | Rafaela Silva, Psicóloga</title>
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#1B2A4A">
+  <link rel="icon" id="icon-ico" href="favicon.ico" sizes="any">
+  <link rel="icon" id="icon-png" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" id="icon-apple" href="apple-touch-icon.png">
   <style>
     body {
       margin: 0;
@@ -32,10 +35,12 @@
       text-decoration: none;
       font-weight: 600;
     }
+    .brand { display: block; height: 46px; width: auto; margin: 0 0 1rem; }
   </style>
 </head>
 <body>
   <main>
+    <img class="brand" id="brand" src="img/logo-horizontal-clara.png" width="1138" height="192" alt="Rafaela Silva Psicóloga">
     <p>Rafaela Aparecida da Silva · Psicóloga · CRP 06/224351</p>
     <h1>Essa página não existe.</h1>
     <p>O endereço pode ter mudado. Na página inicial estão os caminhos de ansiedade, trabalho e relacionamentos, e o WhatsApp para marcar uma conversa.</p>
@@ -47,7 +52,12 @@
   <script>
     (function () {
       var onProject = location.pathname.indexOf("/psicologiarafasilva/") !== -1;
-      document.getElementById("home").setAttribute("href", onProject ? "/psicologiarafasilva/" : "/");
+      var root = onProject ? "/psicologiarafasilva/" : "/";
+      document.getElementById("home").setAttribute("href", root);
+      document.getElementById("brand").setAttribute("src", root + "img/logo-horizontal-clara.png");
+      document.getElementById("icon-ico").setAttribute("href", root + "favicon.ico");
+      document.getElementById("icon-png").setAttribute("href", root + "favicon-32.png");
+      document.getElementById("icon-apple").setAttribute("href", root + "apple-touch-icon.png");
     })();
   </script>
 </body>

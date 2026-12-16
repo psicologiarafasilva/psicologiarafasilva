@@ -80,7 +80,7 @@ body {
 
 img { max-width: 100%; height: auto; }
 
-h1, h2, h3, .positioning, .logo-name {
+h1, h2, h3, .positioning {
   font-family: var(--display);
 }
 
@@ -194,30 +194,25 @@ li a,
 .logo {
   display: flex;
   align-items: center;
-  gap: 0.7rem;
+  flex: none;
   text-decoration: none;
-  color: var(--ink);
   min-width: 0;
 }
 
-.logo:visited { color: var(--ink); }
-
-.logo-mark {
-  flex: none;
-  width: 2.5rem;
-  height: 2.5rem;
-  border-radius: 0.75rem;
-  background: var(--navy);
-  color: #ffd7b0;
-  display: grid;
-  place-items: center;
-  font-weight: 600;
-  font-size: 1.15rem;
+.logo-img {
+  display: block;
+  height: 34px;
+  width: auto;
+  max-width: none;
 }
 
-.logo-text { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
-.logo-name { font-weight: 600; color: var(--ink); font-size: 0.98rem; }
-.logo-meta { font-size: 0.68rem; color: var(--muted); font-weight: 500; }
+.footer-logo {
+  display: block;
+  height: 40px;
+  width: auto;
+  max-width: none;
+  margin: 0 0 0.85rem;
+}
 
 .nav-toggle {
   display: none;
@@ -331,6 +326,7 @@ li a,
   .js .nav ul,
   .nav ul { flex-direction: row; align-items: center; }
   .js .nav .btn { margin: 0 0 0 0.35rem; width: auto; }
+  .logo-img { height: 46px; }
 }
 
 /* Buttons */
@@ -839,6 +835,7 @@ address { font-style: normal; margin: 0 0 0.8rem; }
   .split { grid-template-columns: 1fr 1fr; }
   .footer-grid { grid-template-columns: 1.2fr 1fr 0.8fr; }
   .about-grid { grid-template-columns: 14rem minmax(0, 1fr); gap: 2rem; }
+  .footer-logo { height: 48px; }
   .panel { padding: 1.8rem 1.6rem; }
   .final-cta { padding: 2.6rem 2rem; }
 }

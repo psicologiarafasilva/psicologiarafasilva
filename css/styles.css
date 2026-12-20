@@ -454,7 +454,16 @@ a.btn-secondary:visited {
   max-width: 38rem;
 }
 
-.hero-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 0.35rem; margin: 0.85rem 0 0.7rem; }
+.hero-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 0.35rem; margin: 0.95rem 0 0; }
+
+.follow { padding-top: 2.4rem; padding-bottom: 0.4rem; }
+.follow-copy { max-width: 40rem; }
+.follow-copy p { font-size: 1.05rem; }
+.follow .hero-note,
+.follow .hero-phone,
+.follow .legal { color: var(--muted); }
+.follow .hero-phone a { color: var(--link); }
+.follow .trust-row { color: var(--ink); }
 
 .hero-note,
 .hero-phone,
@@ -551,7 +560,13 @@ a.btn-secondary:visited {
 }
 
 @media (min-width: 980px) {
-  .hero { padding: 3.6rem 0 4.2rem; }
+  .hero {
+    min-height: calc(100svh - var(--header));
+    display: flex;
+    align-items: center;
+    padding: 3.6rem 0 4.2rem;
+  }
+  .hero .wrap { width: min(var(--max), calc(100% - 2.5rem)); }
   .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(18rem, 0.95fr); gap: 3.5rem; align-items: end; }
   .portrait { max-width: 26rem; margin-right: 0; }
   .section { padding: 5.75rem 0; }

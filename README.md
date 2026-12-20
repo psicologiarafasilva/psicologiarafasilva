@@ -43,10 +43,10 @@ O número do site é **(14) 98814-0602**.
 
 Cada botão abre o WhatsApp com uma frase pronta. A frase está codificada no `href` (espaços viram `%20`). As frases de hoje:
 
-- Início: “Olá, Rafaela. Vim pelo site e gostaria de conversar sobre atendimento.”
-- Ansiedade: “Olá, Rafaela. Vim pelo site, pela página de ansiedade, e gostaria de saber como começar.”
-- Relacionamentos: “Olá, Rafaela. Vim pelo site, pela página de relacionamentos, e gostaria de saber como começar.”
-- Trabalho: “Olá, Rafaela. Vim pelo site, pela página de trabalho, e gostaria de saber como começar.”
+- Início: “Olá, Rafaela. Vim pelo site e gostaria de conversar sobre atendimento online.”
+- Ansiedade: “Olá, Rafaela. Vim pelo site, pela página de ansiedade, e gostaria de saber como começar o atendimento online.”
+- Relacionamentos: “Olá, Rafaela. Vim pelo site, pela página de relacionamentos, e gostaria de saber como começar o atendimento online.”
+- Trabalho: “Olá, Rafaela. Vim pelo site, pela página de trabalho, e gostaria de saber como começar o atendimento online.”
 - Valores: “Olá, Rafaela. Vim pelo site e gostaria de saber sobre valores e horários.”
 - Primeira vez: “Olá, Rafaela. Nunca fiz terapia e vim pelo site. Gostaria de entender como funciona.”
 

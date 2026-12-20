@@ -214,6 +214,32 @@ li a,
   margin: 0 0 0.75rem;
 }
 
+.header-cta {
+  margin-left: auto;
+  min-height: 44px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  flex: none;
+}
+
+@media (max-width: 379px) {
+  .header-cta {
+    padding: 0.4rem 0.7rem;
+    min-width: 44px;
+  }
+  .header-cta span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+}
+
 .nav-toggle {
   display: none;
   width: 2.75rem;
@@ -312,6 +338,8 @@ li a,
 }
 
 @media (min-width: 1120px) {
+  .btn.header-cta { display: none; }
+
   .nav-toggle,
   .js .nav-toggle { display: none; }
 
@@ -330,8 +358,8 @@ li a,
   .js .nav ul,
   .nav ul { flex-direction: row; align-items: center; }
   .js .nav .btn { margin: 0 0 0 0.35rem; width: auto; }
-  .nav a { padding: 0.25rem 0.45rem; font-size: 0.94rem; }
-  .nav .btn { padding: 0.55rem 0.95rem; font-size: 0.95rem; }
+  .nav a { padding: 0.25rem 0.32rem; font-size: 0.9rem; white-space: nowrap; }
+  .nav .btn { padding: 0.55rem 0.8rem; font-size: 0.92rem; }
 }
 
 /* Buttons */
@@ -413,13 +441,29 @@ a.btn-secondary:visited {
 
 .hero .kicker { color: #ffd7b0; }
 .hero h1 { color: var(--orange); max-width: 18em; }
+.hero .offer {
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 500;
+  max-width: 36rem;
+  margin: 0 0 0.15rem;
+}
 .hero .lede {
   color: #f4f8fb;
   font-size: 1.08rem;
   max-width: 38rem;
 }
 
-.hero-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 0.35rem; margin: 1.1rem 0 0.35rem; }
+.hero-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 0.35rem; margin: 0.95rem 0 0; }
+
+.follow { padding-top: 2.4rem; padding-bottom: 0.4rem; }
+.follow-copy { max-width: 40rem; }
+.follow-copy p { font-size: 1.05rem; }
+.follow .hero-note,
+.follow .hero-phone,
+.follow .legal { color: var(--muted); }
+.follow .hero-phone a { color: var(--link); }
+.follow .trust-row { color: var(--ink); }
 
 .hero-note,
 .hero-phone,
@@ -516,7 +560,13 @@ a.btn-secondary:visited {
 }
 
 @media (min-width: 980px) {
-  .hero { padding: 3.6rem 0 4.2rem; }
+  .hero {
+    min-height: calc(100svh - var(--header));
+    display: flex;
+    align-items: center;
+    padding: 3.6rem 0 4.2rem;
+  }
+  .hero .wrap { width: min(var(--max), calc(100% - 2.5rem)); }
   .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(18rem, 0.95fr); gap: 3.5rem; align-items: end; }
   .portrait { max-width: 26rem; margin-right: 0; }
   .section { padding: 5.75rem 0; }
@@ -615,7 +665,33 @@ a.btn-secondary:visited {
 
 .split { display: grid; gap: 0.8rem; }
 
+.teaser-grid,
 .article-grid { display: grid; gap: 0.8rem; }
+
+.path-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.path-list a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.95rem 1.05rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--white);
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.path-list a:visited { color: var(--ink); }
+.path-list span { color: var(--muted); font-weight: 400; }
+
+.note-line { margin-top: 1.1rem; color: var(--muted); }
 .article-grid .info-card p:last-child { margin-bottom: 0.85rem; }
 
 .info-card {
@@ -845,6 +921,7 @@ address { font-style: normal; margin: 0 0 0.8rem; }
   .niche-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
   .steps { grid-template-columns: 1fr 1fr; }
   .split { grid-template-columns: 1fr 1fr; }
+  .teaser-grid,
   .article-grid { grid-template-columns: 1fr 1fr 1fr; }
   .footer-grid { grid-template-columns: 1.2fr 1fr 0.8fr; }
   .about-grid { grid-template-columns: 14rem minmax(0, 1fr); gap: 2rem; }
@@ -941,7 +1018,7 @@ address { font-style: normal; margin: 0 0 0.8rem; }
 }
 
 @media print {
-  .wa-float, .nav-toggle, .site-header .btn { display: none !important; }
+  .wa-float, .nav-toggle, .site-header .btn, .header-cta { display: none !important; }
   .hero, .final-cta, .site-footer, .page-hero {
     background: #fff;
     color: #000;

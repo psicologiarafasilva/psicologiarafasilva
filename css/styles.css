@@ -523,7 +523,6 @@ a.btn-secondary:visited {
   border: 0;
   border-top: 1px solid rgba(27, 42, 74, 0.12);
 }
-.hero-home + .follow .hero-note,
 .hero-home + .follow .hero-phone,
 .hero-home + .follow .legal {
   font-size: 0.96875rem;
@@ -531,7 +530,7 @@ a.btn-secondary:visited {
   line-height: 1.55;
   color: #2c3548;
 }
-.hero-home + .follow .hero-note { margin-top: 1.15rem; }
+.hero-home + .follow .hero-phone { margin-top: 1.15rem; }
 .hero-home + .follow .hero-phone a { color: var(--link); }
 .hero-home + .follow .trust-row {
   justify-content: center;
@@ -660,7 +659,6 @@ a.btn-secondary:visited {
   .hero-home + .follow .follow-lead { font-size: 1.125rem; }
   .hero-home + .follow .follow-shift { font-size: 1.125rem; }
   .hero-home + .follow .follow-mission { font-size: 1.0625rem; }
-  .hero-home + .follow .hero-note,
   .hero-home + .follow .hero-phone,
   .hero-home + .follow .legal,
   .hero-home + .follow .trust-row { font-size: 1rem; }

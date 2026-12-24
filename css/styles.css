@@ -464,6 +464,8 @@ a.btn-secondary:visited {
 .follow .legal { color: var(--muted); }
 .follow .hero-phone a { color: var(--link); }
 .follow .trust-row { color: var(--ink); }
+.hero-home + .follow { background: #f8f2ea; }
+.hero-home + .follow .trust-row li::before { background: var(--btn); }
 
 .hero-note,
 .hero-phone,

@@ -466,6 +466,28 @@ a.btn-secondary:visited {
 .follow .trust-row { color: var(--ink); }
 .hero-home + .follow { background: #f8f2ea; }
 .hero-home + .follow .trust-row li::before { background: var(--btn); }
+.hero-home + .follow .follow-copy { max-width: 46rem; }
+.hero-home + .follow .follow-copy > p:first-child {
+  font-size: 1.08rem;
+  font-weight: 500;
+  line-height: 1.62;
+  color: var(--ink);
+}
+.hero-home + .follow .hero-note,
+.hero-home + .follow .hero-phone,
+.hero-home + .follow .legal {
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text);
+}
+.hero-home + .follow .hero-phone a { color: var(--link); }
+.hero-home + .follow .trust-row {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--ink);
+}
 
 .hero-note,
 .hero-phone,
@@ -575,6 +597,10 @@ a.btn-secondary:visited {
   .section { padding: 5.75rem 0; }
   .hero-home + .follow { padding: 2.4rem 0 1.8rem; }
   .hero-home + .follow + #reconhece { padding-top: 2.6rem; }
+  .hero-home + .follow .follow-copy > p:first-child { font-size: 1.1875rem; }
+  .hero-home + .follow .hero-note,
+  .hero-home + .follow .hero-phone,
+  .hero-home + .follow .legal { font-size: 1.0625rem; }
 }
 
 /* Checklist */

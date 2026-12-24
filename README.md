@@ -63,7 +63,7 @@ Há três retratos, cada um em WebP e JPG, nos tamanhos 800 e 480 px de largura.
 
 ## O que ainda precisa ser preenchido
 
-O que já está no site, confirmado por ela: psicóloga formada em 2018 (sem o nome da faculdade), pós-graduada em Gestão Estratégica de T&D (Treinamento e Desenvolvimento), atendimento em psicanálise, e-mail psicologiarafasilva@gmail.com, adultos em sessão individual, horários de segunda a sexta, 8h–14h e 18h–20h.
+O que já está no site, confirmado por ela: psicóloga formada em 2018 (sem o nome da faculdade), pós-graduada em Gestão Estratégica de T&D (Treinamento e Desenvolvimento), atendimento em psicanálise, e-mail psicologiarafasilva@gmail.com, adultos em sessão individual, horários de segunda a sexta, das 8h às 14h, e de segunda a quinta, das 18h às 20h.
 
 Busque no projeto por `TODO Rafaela`. Ainda falta, e não deve ser inventado:
 

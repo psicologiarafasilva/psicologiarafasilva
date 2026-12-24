@@ -649,7 +649,8 @@ a.btn-secondary:visited {
   .hero .wrap { width: min(var(--max), calc(100% - 2.5rem)); }
   .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(18rem, 0.95fr); gap: 3.5rem; align-items: center; }
   .portrait { max-width: 26rem; margin-right: 0; }
-  .hero-home .hero-grid { align-items: start; }
+  .hero-home { padding: 2.25rem 0; }
+  .hero-home .hero-grid { align-items: center; }
   .hero-home .portrait { max-width: 18.75rem; }
   .hero-home h1 { margin-bottom: 1.05rem; }
   .hero-home .hero-actions { margin-top: 1.15rem; }

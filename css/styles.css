@@ -465,24 +465,6 @@ a.btn-secondary:visited {
 .follow .hero-phone a { color: var(--link); }
 .follow .trust-row { color: var(--ink); }
 
-.follow-home .follow-grid { display: grid; gap: 1.15rem; }
-.follow-home .follow-copy { max-width: none; }
-.follow-home .follow-copy p {
-  margin: 0;
-  font-size: 1.12rem;
-  line-height: 1.7;
-}
-.follow-card {
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 1.05rem 1.15rem 0.95rem;
-}
-.follow-card .hero-note,
-.follow-card .hero-phone,
-.follow-card .legal { margin: 0.15rem 0; }
-.follow-card .trust-row { margin-top: 0.65rem; }
-
 .hero-note,
 .hero-phone,
 .legal {
@@ -570,12 +552,6 @@ a.btn-secondary:visited {
 @media (max-width: 719px) {
   .hero-actions .btn { width: 100%; }
   .trust-row { padding-right: 8.75rem; }
-  .follow-home .trust-row {
-    padding-right: 0;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.4rem;
-  }
   .site-footer a {
     display: inline-flex;
     align-items: center;
@@ -595,14 +571,8 @@ a.btn-secondary:visited {
   .hero-home h1 { margin-bottom: 1.05rem; }
   .hero-home .hero-actions { margin-top: 1.15rem; }
   .section { padding: 5.75rem 0; }
-  .follow-home { padding: 2.35rem 0 2.15rem; }
-  .follow-home .follow-grid {
-    grid-template-columns: minmax(0, 1.45fr) minmax(18.5rem, 0.9fr);
-    gap: 2.4rem;
-    align-items: center;
-  }
-  .follow-home .follow-copy p { font-size: 1.18rem; }
-  .follow-home + #reconhece { padding-top: 2.6rem; }
+  .hero-home + .follow { padding: 2.4rem 0 1.8rem; }
+  .hero-home + .follow + #reconhece { padding-top: 2.6rem; }
 }
 
 /* Checklist */

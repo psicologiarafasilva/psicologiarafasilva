@@ -657,64 +657,92 @@ a.btn-secondary:visited {
 
 @media (max-width: 719px) {
   .hero-home {
-    padding: 0;
+    padding: 1.35rem 0 1.45rem;
   }
   .hero-home .hero-grid {
-    gap: 0;
+    gap: 1.25rem;
   }
   .hero-home .hero-copy {
-    min-height: calc(100svh - var(--header));
-    min-height: calc(100dvh - var(--header));
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    gap: clamp(0.55rem, 1.4dvh, 1rem);
-    padding: clamp(0.8rem, 2dvh, 1.35rem) 0 calc(4.35rem + env(safe-area-inset-bottom));
-    box-sizing: border-box;
+    gap: 0.85rem;
   }
   .hero-home .kicker {
     margin: 0;
-    font-size: clamp(0.72rem, 1.35dvh, 0.82rem);
   }
   .hero-home h1 {
     margin: 0;
-    font-size: clamp(2.3rem, 3.05dvh + 0.9rem, 2.85rem);
-    line-height: 1.08;
+    font-size: clamp(2.15rem, 8.2vw, 2.45rem);
+    line-height: 1.12;
   }
   .hero-home .offer {
     margin: 0;
-    font-size: clamp(1.02rem, 1.05dvh + 0.5rem, 1.22rem);
-    line-height: 1.52;
+    font-size: 1.05rem;
+    line-height: 1.5;
   }
   .hero-home .hero-stats {
-    margin: 0;
-  }
-  .hero-home .hero-stat-value {
-    font-size: clamp(1.35rem, 1.7dvh + 0.62rem, 1.75rem);
+    margin: 0.15rem 0 0;
   }
   .hero-home .hero-actions {
-    margin: 0;
-    padding-right: 0.15rem;
+    margin: 0.15rem 0 0;
   }
   .hero-home .hero-actions .btn {
-    min-height: 3.15rem;
-    font-size: 1.02rem;
+    padding-left: 1rem;
+    padding-right: 3.4rem;
   }
   .hero-home .hero-photo {
-    min-height: 100svh;
-    min-height: 100dvh;
     display: flex;
-    align-items: center;
     justify-content: center;
-    padding: calc(var(--header) + 0.55rem) 0 0.75rem;
-    box-sizing: border-box;
+    padding: 0;
   }
   .hero-home .portrait {
-    width: min(calc(100vw - 1.15rem), calc((100svh - var(--header) - 1.7rem) * 800 / 1273));
-    width: min(calc(100vw - 1.15rem), calc((100dvh - var(--header) - 1.7rem) * 800 / 1273));
-    max-width: 24rem;
+    width: min(16.25rem, 68vw, calc(56svh * 800 / 1273));
+    max-width: 16.25rem;
     margin: 0;
   }
+}
+
+/* Keep the photo below the first screen without a band between the button and the photo. */
+@media (max-width: 719px) and (min-height: 640px) {
+  .hero-home { padding-top: 2.55rem; }
+  .hero-home .hero-copy { gap: 1.9rem; }
+  .hero-home .offer { line-height: 1.64; }
+}
+@media (max-width: 719px) and (min-height: 690px) {
+  .hero-home { padding-top: 3.05rem; }
+  .hero-home .hero-copy { gap: 2.28rem; }
+}
+@media (max-width: 719px) and (min-height: 720px) {
+  .hero-home { padding-top: 2.35rem; }
+  .hero-home .hero-copy { gap: 1.6rem; }
+  .hero-home h1 { font-size: 2.42rem; }
+  .hero-home .offer { font-size: 1.08rem; line-height: 1.6; }
+}
+@media (max-width: 719px) and (min-height: 745px) {
+  .hero-home { padding-top: 2.35rem; }
+  .hero-home .hero-copy { gap: 1.7rem; }
+  .hero-home h1 { font-size: 2.52rem; }
+  .hero-home .offer { font-size: 1.1rem; line-height: 1.66; }
+}
+@media (max-width: 719px) and (min-height: 770px) {
+  .hero-home { padding-top: 3.05rem; }
+  .hero-home .hero-copy { gap: 2.3rem; }
+}
+@media (max-width: 719px) and (min-width: 400px) and (min-height: 760px) {
+  .hero-home .hero-copy { gap: 2.55rem; }
+}
+@media (max-width: 719px) and (min-height: 820px) {
+  .hero-home { padding-top: 3.2rem; }
+  .hero-home .hero-copy { gap: 2.55rem; }
+  .hero-home h1 { font-size: 2.68rem; }
+  .hero-home .offer { font-size: 1.14rem; line-height: 1.7; }
+  .hero-home .hero-stat-value { font-size: 1.7rem; }
+}
+@media (max-width: 719px) and (min-height: 900px) {
+  .hero-home { padding-top: 4.15rem; }
+  .hero-home .hero-copy { gap: 3.25rem; }
+  .hero-home h1 { font-size: 2.82rem; }
+  .hero-home .offer { font-size: 1.18rem; }
 }
 
 @media (max-width: 719px) {

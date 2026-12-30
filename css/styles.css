@@ -448,6 +448,9 @@ a.btn-secondary:visited {
   max-width: 36rem;
   margin: 0 0 0.15rem;
 }
+.hero-home .offer {
+  max-width: 36em;
+}
 .hero .lede {
   color: #f4f8fb;
   font-size: 1.08rem;

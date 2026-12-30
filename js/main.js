@@ -69,17 +69,7 @@
   }
 
   var floatBtn = document.querySelector(".wa-float");
-  if (floatBtn) {
-    var hero = document.querySelector(".hero, .page-hero");
-    function syncFloat() {
-      var show = true;
-      if (hero) show = window.scrollY > hero.offsetHeight * 0.72;
-      if (show) floatBtn.removeAttribute("hidden");
-      else floatBtn.setAttribute("hidden", "");
-    }
-    syncFloat();
-    window.addEventListener("scroll", syncFloat, { passive: true });
-  }
+  if (floatBtn) floatBtn.removeAttribute("hidden");
 
   document.querySelectorAll("a[data-cta]").forEach(function (link) {
     link.addEventListener("click", function () {
